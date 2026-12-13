@@ -37,8 +37,11 @@ A beginner-level relational database design project for an online store using Po
 ```text
 ecommerce-db/
 ├── README.md       # Project documentation and ERD overview
-├── erd.png         # Visual Entity-Relationship Diagram
-├── schema.sql      # DDL script to create tables, keys, and constraints
-├── seed.sql        # Sample dataset for testing
-└── queries.sql     # Practice queries (JOINs, filters, and aggregations)
+├── order-system-db/
+│   ├── erd.png         # Visual Entity-Relationship Diagram
+│   ├── schema.sql      # DDL script to create tables, keys, and constraints
+│   ├── seed.sql        # Sample dataset for testing
+│   └── queries.sql     # Practice queries (JOINs, filters, and aggregations)
+├── notes/
+│   └── cheat-sheet.md
 ```
