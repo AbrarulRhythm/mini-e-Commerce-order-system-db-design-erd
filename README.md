@@ -4,7 +4,7 @@ A beginner-level relational database design project for an online store using Po
 
 ## Entity-Relationship Diagram (ERD)
 
-![E-Commerce Database ERD](./erd.png)
+![E-Commerce Database ERD](./order-system-db/erd.png)
 
 <!-- <img width="2050" height="1100" alt="erd" src="https://github.com/user-attachments/assets/09b7e35e-3ccc-4eee-b07b-3fc50f61c298" /> -->
 
