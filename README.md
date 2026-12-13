@@ -42,6 +42,6 @@ ecommerce-db/
 │   ├── schema.sql      # DDL script to create tables, keys, and constraints
 │   ├── seed.sql        # Sample dataset for testing
 │   └── queries.sql     # Practice queries (JOINs, filters, and aggregations)
-├── notes/
-│   └── cheat-sheet.md
+└── notes/
+    └── cheat-sheet.md
 ```
